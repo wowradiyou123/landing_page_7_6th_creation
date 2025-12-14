@@ -1,0 +1,5 @@
+.book-3d {
+  perspective: 1600px;
+  transform-style: preserve-3d;
+}
+
